@@ -31,7 +31,7 @@ const portfolioData = {
       "I build privacy-first LLM systems, retrieval-augmented pipelines, and autonomous multi-agent applications — and I like making messy data make sense along the way.",
     location: "Cork, Ireland",
     ctaPrimary: { label: "View Projects", href: "#projects" },
-    ctaSecondary: { label: "Download Resume", href: "assets/Ashfaq_Ahamed_Resume.pdf" }
+    ctaSecondary: { label: "Download Resume", href: "assets/Ashfaq_ahamed_cv.pdf" }
   },
 
   // ---------------------------------------------------------------------
